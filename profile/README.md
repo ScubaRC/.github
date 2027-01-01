@@ -1,6 +1,8 @@
 # Scuba Research Collective (`ScubaRC`)
 
-**Principal Investigator:** Timothy E. Herbin · [ORCID `0009-0003-3707-1216`](https://orcid.org/0009-0003-3707-1216)
+**Founder & Principal Investigator:** Timothy Herbin ([ORCID `0009-0003-3707-1216`](https://orcid.org/0009-0003-3707-1216))  
+**Research Collective:** Phonta Williams Sr. ([ORCID `0009-0001-9902-0225`](https://orcid.org/0009-0001-9902-0225)) · David Gonzalez ([ORCID `0009-0007-9292-222X`](https://orcid.org/0009-0007-9292-222X))  
+**Website:** [scubaresearchcollective.com](https://scubaresearchcollective.com) · **Audits & Services:** [scubaresearchcollective.com/services](https://scubaresearchcollective.com/services) · **LinkedIn:** [Scuba Research Collective](https://www.linkedin.com/company/scuba-research-collective/) · **Correspondence:** [`research@scubaresearchcollective.com`](mailto:research@scubaresearchcollective.com)
 
 Independent computational research in **Lean 4 formal mathematics**, **historical-corpus structural benchmarking**, **geophysical and metrological data analysis**, and **experimental physics modeling**. Across formal proof kernels, physical metrology, and undeciphered historical manuscripts, every ScubaRC release applies one verification standard: SHA-256-pinned inputs, deterministic offline reproduction, explicit negative controls and scope boundaries, and automated continuous-integration checks.
 
